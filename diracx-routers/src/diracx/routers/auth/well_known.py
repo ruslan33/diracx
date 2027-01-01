@@ -59,6 +59,6 @@ async def get_installation_metadata(
 async def get_security_txt() -> str:
     """Get the security.txt file."""
     return """Contact: https://github.com/DIRACGrid/diracx/security/advisories/new
-Expires: 2026-07-02T23:59:59.000Z
+Expires: 2028-01-01T09:44:17.773Z
 Preferred-Languages: en
 """
